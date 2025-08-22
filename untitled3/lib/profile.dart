@@ -18,16 +18,9 @@ class ProfilePage extends StatelessWidget {
             decoration: BoxDecoration(
               shape: BoxShape.circle,
               color: Colors.grey[300],
-              border: Border.all(
-                color: Colors.red,
-                width: 3,
-              ),
+              border: Border.all(color: Colors.red, width: 3),
             ),
-            child: const Icon(
-              Icons.person,
-              size: 60,
-              color: Colors.red,
-            ),
+            child: const Icon(Icons.person, size: 60, color: Colors.red),
           ),
           const SizedBox(height: 20),
 
@@ -55,17 +48,14 @@ class ProfilePage extends StatelessWidget {
             padding: EdgeInsets.symmetric(horizontal: 16.0),
             child: Text(
               'Profile page test '
-                  'Task Flutter '
-                  'Formula One Enthusiast',
-              style: TextStyle(
-                fontSize: 16,
-                height: 1.5,
-              ),
+              'Task Flutter '
+              'Formula One Enthusiast',
+              style: TextStyle(fontSize: 16, height: 1.5),
               textAlign: TextAlign.center,
             ),
           ),
           const SizedBox(height: 30),
-          // Info Tambahan
+
           Container(
             padding: const EdgeInsets.all(16),
             decoration: BoxDecoration(
